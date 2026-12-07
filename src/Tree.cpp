@@ -44,6 +44,7 @@ void Tree::add(std::string filename, std::string blobHash){
     for(auto& entry : entries){
         if(entry.filename == filename){
             entry.blobHash = blobHash;
+            updateHash();
             return;
         }
     }
